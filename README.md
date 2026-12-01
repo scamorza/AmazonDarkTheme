@@ -1,4 +1,4 @@
-# AmazonBlackTheme
+# AmazonDarkTheme
 
 A userscript that adds a dark theme to Amazon without inverting images.
 
@@ -6,7 +6,7 @@ A userscript that adds a dark theme to Amazon without inverting images.
 
 1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/) or
    [Violentmonkey](https://violentmonkey.github.io/).
-2. Open [`amazondm.user.js`](https://github.com/scamorza/AmazonBlackTheme/raw/master/amazondm.user.js)
+2. Open [`amazondm.user.js`](https://github.com/scamorza/AmazonDarkTheme/raw/master/amazondm.user.js)
    and confirm the installation.
 
 ## How it works

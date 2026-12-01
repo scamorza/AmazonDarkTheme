@@ -1,10 +1,10 @@
 // ==UserScript==
-// @name         AmazonBlackTheme
-// @namespace    https://github.com/scamorza/AmazonBlackTheme
+// @name         AmazonDarkTheme
+// @namespace    https://github.com/scamorza/AmazonDarkTheme
 // @version      1.0
 // @description  Dark theme for Amazon, powered by Dark Reader, without inverting images.
-// @updateURL    https://github.com/scamorza/AmazonBlackTheme/raw/master/amazondm.user.js
-// @downloadURL  https://github.com/scamorza/AmazonBlackTheme/raw/master/amazondm.user.js
+// @updateURL    https://github.com/scamorza/AmazonDarkTheme/raw/master/amazondm.user.js
+// @downloadURL  https://github.com/scamorza/AmazonDarkTheme/raw/master/amazondm.user.js
 // @author       scamorza
 // @include      /^https:\/\/www\.amazon\.(?:com(?:\.(?:au|be|br|mx|tr))?|co\.(?:jp|uk|za)|ae|ca|cn|de|eg|es|fr|ie|in|it|nl|pl|sa|se|sg)\//
 // @require      https://unpkg.com/darkreader@4.9.135/darkreader.js
@@ -127,7 +127,7 @@
             GM_setValue(themeKey, {});
         } else {
             if (typeof changes !== 'object' || Array.isArray(changes)) {
-                console.warn('[AmazonBlackTheme] Expected an object, for example: amazondm.theme({ contrast: 100 })');
+                console.warn('[AmazonDarkTheme] Expected an object, for example: amazondm.theme({ contrast: 100 })');
                 return undefined;
             }
 
@@ -138,7 +138,7 @@
                     ? `${key}: expected ${themeRules[key].expected}`
                     : `${key}: unknown setting`));
             if (errors.length > 0) {
-                console.warn(`[AmazonBlackTheme] Nothing was saved:\n${errors.join('\n')}`);
+                console.warn(`[AmazonDarkTheme] Nothing was saved:\n${errors.join('\n')}`);
                 return undefined;
             }
 
